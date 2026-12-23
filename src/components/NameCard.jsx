@@ -3,7 +3,7 @@ import { Card, Typography } from '@heroui/react';
 import { Star, TerminalLine } from "@gravity-ui/icons";
 
 const NameCard = ({ name, searchTerm }) => {
-  const keepWhenSearched = searchTerm ? name.list.some(n => n.toLowerCase().includes(searchTerm)) : true;
+  const keepWhenSearched = searchTerm ? name.list.some(n => n.toLowerCase().includes(searchTerm.toLowerCase())) : true;
 
   if (!keepWhenSearched) { 
     return null;
@@ -20,7 +20,7 @@ const NameCard = ({ name, searchTerm }) => {
       <Card.Content>
         <ol>
           {name.list.map(fullname => {
-            if (searchTerm && !fullname.toLowerCase().includes(searchTerm)) { 
+            if (searchTerm && !fullname.toLowerCase().includes(searchTerm.toLowerCase())) { 
               return null;
             }
 

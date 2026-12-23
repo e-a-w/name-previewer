@@ -16,7 +16,7 @@ const NameGrid = ({ firstNames, middleNames, searchTerm }) => {
   return (
     <section className="flex flex-wrap gap-5 justify-center">
       {
-        combinations().map(name => <NameCard name={name} searchTerm={searchTerm.toLowerCase()} />)
+        combinations().map(name => <NameCard name={name} searchTerm={searchTerm} />)
       }
     </section>
 )
