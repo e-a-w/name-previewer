@@ -10,10 +10,11 @@ const NameCard = ({ name, searchTerm }) => {
   }
 
   return (
-    <Card variant="secondary" className="w-full max-w-2xl" key={`fname-${name.firstName.id}`} >
+    <Card variant="secondary" className="w-full min-w-xs max-w-2xl" key={`fname-${name.firstName.id}`} >
       <Card.Header>
         <div className="flex items-center gap-1">
-          <Star /><Card.Title>{name.firstName.name}</Card.Title>
+          <Star className="text-amber-300"/>
+          <Card.Title>{name.firstName.name}</Card.Title>
         </div>
       </Card.Header>
 
@@ -26,7 +27,7 @@ const NameCard = ({ name, searchTerm }) => {
 
             return (
               <li className="flex items-center gap-2 ">
-                <TerminalLine />
+                <TerminalLine className="text-emerald-500" />
                 <Typography type="body-sm" key={fullname} >{fullname}</Typography>
               </li>
             )

@@ -28,14 +28,14 @@ function App() {
   const [searchTerm, setSearchTerm] = useState(null)
 
   return (
-    <main className="w-full h-full p-5 flex flex-wrap flex-col gap-5 justify-center">
+    <main className="w-full h-full p-5 flex flex-wrap flex-col gap-5 justify-center items-center">
       <Header />
 
-      <SearchField name="search" value={searchTerm} onChange={setSearchTerm}>
+      <SearchField className="w-full max-w-2xl" name="search" value={searchTerm} onChange={setSearchTerm}>
         <Label>Filter</Label>
         <SearchField.Group>
           <SearchField.SearchIcon />
-          <SearchField.Input className="w-70" placeholder="filter" />
+          <SearchField.Input placeholder="filter names..." />
           <SearchField.ClearButton />
         </SearchField.Group>
       </SearchField>
